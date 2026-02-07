@@ -22,7 +22,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <Leaf className="h-6 w-6" />
           <span className="font-bold text-xl tracking-tight text-foreground">AgriPredict</span>
         </div>
-        <p className="text-xs text-muted-foreground mt-1">v1.0.0 • ML Model Loaded</p>
       </div>
       
       <nav className="flex-1 p-4 space-y-2">
